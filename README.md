@@ -1,8 +1,26 @@
 # nano-scale-site
 
-Home, privacy and support pages for the Nano Scale app. Plain HTML, no build step.
+Website for **Nano Scale**, an iPhone and iPad app for Bluetooth scales: live weight, flow rate, tare and a timer. No registration, tracking or ads.
+
+<https://tomasbabulak.github.io/nano-scale-site/>
+
+Plain HTML, no build step.
+
+| Path | |
+|---|---|
+| `index.html` | Home |
+| `privacy/` | Privacy policy |
+| `support/` | Support, and requests for other scales |
+| `style.css` | Styles for all pages |
+| `scripts/check.py` | Checks the pages and links |
 
 The App Store listing and the app link to `/privacy/` and `/support/`, so keep those paths. When the privacy policy changes, change its date too.
+
+## Preview
+
+```bash
+python3 -m http.server 8000   # then open http://localhost:8000
+```
 
 ## Publish
 
